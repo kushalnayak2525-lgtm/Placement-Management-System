@@ -1,4 +1,4 @@
-\# Placement Management System
+\# Placement Management System - Student Module
 
 A college placement management software.
 
