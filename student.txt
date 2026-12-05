@@ -1,0 +1,5 @@
+Student ID: 101
+Name: Rahul
+Department: CSE
+CGPA: 9.0
+Eligibility: Eligible
