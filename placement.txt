@@ -2,3 +2,8 @@ Application ID: 301
 Student ID: 101
 Company ID: 201
 Status: Pending
+Eligibility Criteria: CGPA 7.0 and above
+Submission Date: 05-12-2026
+Eligibility Validation: Enabled
+Application Status Tracking: Enabled
+Form Defect: Fixed
