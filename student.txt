@@ -4,3 +4,4 @@ Department: CSE
 CGPA: 9.0
 Eligibility: Eligible
 Phone: 9876543210
+Graduation Year: 2029
