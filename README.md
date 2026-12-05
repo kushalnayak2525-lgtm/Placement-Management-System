@@ -1,6 +1,3 @@
-\# Placement Management System - Student Module
-
-A college placement management software.
-
-Modules: Student Registration, Company and Job Posting, Placement Application.
-
+# Placement Management System
+Student module: registration and profile management.
+Company module: company and job posting management.
